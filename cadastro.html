@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Visitantes e Moradores</h1>
+    <nav>
+      <a href="index.html">Início</a> |
+      <a href="produtos.html">Produtos</a> |
+      <a href="eventos.html">Eventos</a> |
+      <a href="cadastro.html">Cadastro</a> |
+      <a href="mapa.html">Mapa</a>
+    </nav>
+  </header>
+
+  <main>
+    <form>
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+
+        <label>Nome: <input type="text" name="nome"></label><br>
+        <label>Email: <input type="email" name="email"></label><br>
+        <label>Senha: <input type="password" name="senha"></label><br>
+        <label>Idade: <input type="number" name="idade"></label><br>
+        <label>Data de Nascimento: <input type="date" name="nascimento"></label><br>
+        <label>Cor Favorita: <input type="color" name="cor"></label><br>
+        <label>Sua Foto: <input type="file" name="foto"></label><br>
+
+        <label>Fruta favorita:
+          <select name="fruta">
+            <option>Maçã</option>
+            <option>Banana</option>
+            <option>Laranja</option>
+            <option>Uva</option>
+
+          </select>
+        </label><br>
+
+        <label><input type="checkbox" name="termos"> Aceito os termos</label><br>
+
+        <p>Tipo de visitante:</p>
+        <label><input type="radio" name="tipo" value="morador"> Morador</label>
+        <label><input type="radio" name="tipo" value="visitante"> Visitante</label><br>
+
+        <label>Nível de interesse:
+          <input type="range" min="0" max="10" name="interesse">
+        </label><br>
+
+        <input type="submit" value="Enviar">
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>
